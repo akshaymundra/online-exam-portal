@@ -51,7 +51,7 @@ Ensure the following are installed on your system:
 
 1. Clone the repository:
    ```bash
-   git clone git@github.com:akshay-mundra/online-exam-portal.git
+   git clone git@github.com:akshaymundra/online-exam-portal.git
    cd online-exam-portal
    ```
 2. Install dependencies
